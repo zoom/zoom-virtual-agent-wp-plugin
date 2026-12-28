@@ -1,0 +1,19 @@
+{
+  "name": "zoom-virtual-agent-dev",
+  "private": true,
+  "description": "Development tooling for the Zoom Virtual Agent WordPress plugin. Not shipped.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "bin/build-zip.sh",
+    "env:latest": "wp-env --config=wp-env/latest/.wp-env.json",
+    "env:min": "wp-env --config=wp-env/min/.wp-env.json",
+    "test": "bin/test.sh latest",
+    "test:min": "bin/test.sh min"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "@wordpress/env": "12.1.0"
+  }
+}

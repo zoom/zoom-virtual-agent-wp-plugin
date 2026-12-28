@@ -1,0 +1,4 @@
+*** Zoom Virtual Agent Changelog ***
+
+2026-11-27 - version 1.0.0
+* Initial release.

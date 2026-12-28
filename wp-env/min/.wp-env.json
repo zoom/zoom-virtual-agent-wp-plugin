@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/wp-env.json",
+	"core": "https://downloads.wordpress.org/release/wordpress-7.0.8.zip",
+	"phpVersion": "7.4",
+	"port": 8890,
+	"plugins": [
+		"https://downloads.wordpress.org/plugin/plugin-check.2.2.0.zip"
+	],
+	"mappings": {
+		"wp-content/zva-build": "./build",
+		"wp-content/zva-tests": "./tests"
+	},
+	"config": {
+		"WP_DEBUG": true,
+		"WP_DEBUG_LOG": true,
+		"WP_DEBUG_DISPLAY": false
+	},
+	"testsEnvironment": false
+}
